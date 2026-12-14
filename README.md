@@ -1,16 +1,23 @@
-## Hi there 👋
+### Hi there 👋, I'm Arka Dyuti Bose!
 
-<!--
-**ArkaDyutiBose/ArkaDyutiBose** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a developer passionate about **Java**, **Python**, **Data Science**, and **Complex Network Analysis**. I enjoy building both structured software applications and data-driven graph models.
 
-Here are some ideas to get you started:
+- 🔭 **Currently working on:** Exploring graph-based models and network relationships in music.
+- 🌱 **Learning:** Web development (HTML/CSS) and full-stack software engineering.
+- 💡 **Interests:** Object-Oriented Programming, Graph Theory, Music Information Retrieval, and FinTech systems.
+- 💬 **Ask me about:** Java, Python, Jupyter Notebooks, and Network Science.
+- 📫 **How to reach me:** [arkadyutibose@gmail.com]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tech Stack & Tools
+* **Languages:** Java, Python, HTML
+* **Data & Analysis:** Pandas, NumPy, NetworkX, Jupyter Notebook
+* **Tools:** Git, GitHub
+
+---
+
+### 📌 Featured Projects
+* **[Beyond Melody](https://github.com):** A graph-based model capturing relationships among songs and artists to analyze music plagiarism.
+* **[Music Network Model](https://github.com):** Analyzing 5,000 songs across 5 languages using audio features and HITS-based thresholding.
+* **Java Projects:** *(Ecommerce Application)*
